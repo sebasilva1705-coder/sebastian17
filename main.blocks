@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="QX1^09k|ky4g4Q~kMQMo" x="466" y="-166"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="fUT}f[2zbNslDu[?RgLd"><field name="LEDS">`
+        # # # # # 
+        . . . . . 
+        . # # # . 
+        . . . . . 
+        # # # # #
+        `</field></block></statement></block><block type="device_button_event" id="oG|5a6u6Hr,g-nmlQK^-" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play" id="5^)eJFKYAR%i?R?lON[i"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="z3nM86GtOR4hwZ_;GiQ#"><value name="melody"><shadow type="melody_editor" id="L8^5y9K]P2|V[jmmh[1@"><field name="melody">"B C G C5 B E B E "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id=",vVEg:Z!N[zou|LJmwN*"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value></block></statement></block><block type="device_print_message" id="Hk?Iejmgs@t-QYxz%(W#" disabled-reasons="pxt_automatic_disabled" x="279" y="157"><value name="text"><shadow type="text" id="*3re/b{|mBcWmGT*JDiq" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">Hola soy Seba</field></shadow></value></block></xml>
